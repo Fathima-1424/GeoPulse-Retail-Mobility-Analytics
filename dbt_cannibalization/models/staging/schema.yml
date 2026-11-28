@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_gps_pings
+    description: "Cleaned and standardized GPS ping records from Snowflake raw data"
+
+    columns:
+      - name: device_id
+        description: "Unique device identifier for each GPS ping"
+        data_tests:
+          - not_null
+
+      - name: latitude
+        data_tests:
+          - not_null
+
+      - name: longitude
+        data_tests:
+          - not_null
+
+      - name: event_timestamp
+        data_tests:
+          - not_null

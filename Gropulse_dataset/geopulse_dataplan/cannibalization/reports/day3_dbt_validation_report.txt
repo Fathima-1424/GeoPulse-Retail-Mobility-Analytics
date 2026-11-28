@@ -1,0 +1,38 @@
+GEOPULSE - DAY 3 DBT VALIDATION REPORT
+=====================================
+
+Project: GeoPulse Retail Mobility Analytics
+Platform: Snowflake
+Transformation Tool: dbt
+
+SOURCE DETAILS
+--------------
+Database: GEOPULSE_DB
+Schema: RAW
+Source Table: GPS_PINGS
+
+STAGING MODEL
+-------------
+Model: stg_gps_pings
+Materialization: View
+Output: RAW.STG_GPS_PINGS
+Execution Status: SUCCESS
+
+DATA QUALITY TESTS
+------------------
+1. device_id NOT NULL       : PASS
+2. latitude NOT NULL        : PASS
+3. longitude NOT NULL       : PASS
+4. event_timestamp NOT NULL : PASS
+
+Total Tests Executed: 4
+Passed: 4
+Failed: 0
+
+CONCLUSION
+----------
+The GPS staging model was successfully created in Snowflake.
+All four selected data quality tests passed.
+The staging model is ready for further analytics transformations.
+
+Note: Store-level analysis requires valid store location records.
