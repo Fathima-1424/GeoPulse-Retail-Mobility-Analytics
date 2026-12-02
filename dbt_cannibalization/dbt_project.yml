@@ -34,3 +34,14 @@ models:
     # Config indicated by + and applies to all files under models/example/
     example:
       +materialized: view
+
+seeds:
+  dbt_cannibalization:
+    store_locations:
+      +column_types:
+        StoreID: varchar(50)
+        StoreName: varchar(100)
+        Latitude: float
+        Longitude: float
+        GeofenceRadiusMeters: float
+
