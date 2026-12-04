@@ -1,0 +1,5 @@
+STORE OVERLAP VALIDATION
+===================================
+Store location data is missing or header-only.
+Store-pair overlap cannot be calculated reliably.
+No artificial zero overlap values have been generated.

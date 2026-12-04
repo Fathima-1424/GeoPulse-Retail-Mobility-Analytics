@@ -1,0 +1,13 @@
+CANNIBALIZATION SQL ANALYSIS REPORT
+===================================
+
+GPS-store matched records: 0
+Devices mapped to stores: 0
+Devices visiting multiple stores: 0
+Multiple-store device percentage: 0.00%
+Store pairs with shared devices: 0
+
+No GPS-store matches are available.
+Actual store coordinates are required before real cannibalization results can be calculated.
+
+Note: Device overlap is a mobility indicator. It does not independently prove sales cannibalization.

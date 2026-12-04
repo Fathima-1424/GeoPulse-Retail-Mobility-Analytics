@@ -1,0 +1,22 @@
+GEOPULSE SQL AND PYTHON VALIDATION
+=================================
+
+Project: GeoPulse Retail Mobility Analytics
+
+Python validation:
+- GPS records: 100000
+- Unique devices: 1000
+- Exact duplicate rows: 0
+
+dbt validation:
+- Day 4 staging and intermediate models were tested.
+- Previously recorded dbt tests: 4 passed.
+- Day 5 output CSVs need populated data before numerical comparison.
+
+Validation observations:
+- Python GPS record counts can be checked independently.
+- Store visit comparison requires store coordinates.
+- Multi-store percentage requires geofence matching.
+- Store-pair overlap requires valid store visit records.
+
+Status: Partial validation completed.

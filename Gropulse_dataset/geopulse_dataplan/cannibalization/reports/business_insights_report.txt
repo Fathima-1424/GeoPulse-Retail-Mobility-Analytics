@@ -1,0 +1,6 @@
+GEOPULSE BUSINESS INSIGHTS
+========================================
+Total GPS records: 100000
+Unique devices: 1000
+Daily and weekly device movement has been generated.
+Store cannibalization requires valid store coordinates.
