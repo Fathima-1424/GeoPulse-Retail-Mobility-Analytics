@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: fct_device_mobility_rankings
+    description: "Device mobility rankings across all mobility segments."
+
+    columns:
+      - name: device_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: mobility_segment
+        data_tests:
+          - not_null
+
+      - name: total_distance_km
+        data_tests:
+          - not_null
+          - positive_value
+
+      - name: distance_rank
+        data_tests:
+          - not_null
+
+      - name: segment_distance_rank
+        data_tests:
+          - not_null
+
+      - name: avg_speed_rank
+        data_tests:
+          - not_null
+
+      - name: max_speed_rank
+        data_tests:
+          - not_null
